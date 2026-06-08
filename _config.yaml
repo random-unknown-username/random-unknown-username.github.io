@@ -1,0 +1,22 @@
+title: "Rand0m_Unkn0wn"
+description: "Security research, bug bounty writeups, and cool tools for finding weird bugs."
+url: "https://random-unknown-username.github.io"
+author: "Satvik"
+
+markdown: kramdown
+permalink: /:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: /feed.xml
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - .gitignore
+  - README.md
+  - LICENSE

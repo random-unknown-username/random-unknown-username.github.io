@@ -1,0 +1,9 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+Gemfile.lock
+.DS_Store
+node_modules/
+*.swp
+*.swo
+*~
